@@ -30,7 +30,7 @@ Open the folder in VS Code.
 Open index.html in a browser, or use the VS Code "Live Server" extension.
 
 ## Repository Structure
-ri-pta-wede5020-part1-part2-part3-ST10512276
+```
 ├── index.html
 ├── about.html
 ├── menu.html
@@ -42,9 +42,7 @@ ri-pta-wede5020-part1-part2-part3-ST10512276
 │   └── style.css
 ├── README.md
 └── CHANGELOG.md
-
-##########################################################
-
+```
 ## SEO Keyword Reasearch
 To find keywords, I typed phrases like "Rosebank Cafeteria" into Google and looked at the suggested searches and the "People also ask" box. I chose keywords that match the name of the cafeteria and what it really offers, and I used each one naturally in the page text.
 
